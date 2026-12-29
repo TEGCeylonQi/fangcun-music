@@ -1,9 +1,9 @@
 {
-  "versionCode": 126,
-  "versionName": "1.0.6",
-  "apkUrl": "https://github.com/TEGCeylonQi/carmusic-release/releases/download/v1.0.6/carmusic-1.0.6.apk",
-  "sha256": "2c3f33e92e1d167e5607f55368dd154e8c0bd784f3f58409f0a69effa19e5987",
+  "versionCode": 128,
+  "versionName": "1.0.8",
+  "apkUrl": "https://github.com/TEGCeylonQi/fangcun-music/releases/download/v1.0.8/fangcun-music-1.0.8.apk",
+  "sha256": "dcb143ece112e12baeda32fad011b108ed5d6860b29c896e52eee3632bb0d39d",
   "sizeBytes": 16532058,
   "force": false,
-  "notes": "首个发布版。为零跑 C01 车机做的网易云音乐播放软件，主屏和副驾屏都能用。歌词逐字显示带翻译，背景光雾随音乐节奏变化；副驾屏可以点歌；能看车辆电量、档位、车速等信息；支持手机遥控、缓存下载、软件更新。"
+  "notes": "资料库只放自己的歌单，常听搬到首页，副驾能搜索点歌，爱心认得准了。"
 }
