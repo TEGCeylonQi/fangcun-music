@@ -1,0 +1,15 @@
+{
+  "manifestUrls": [
+    "https://cdn.jsdelivr.net/gh/TEGCeylonQi/fangcun-music@main/version.json",
+    "https://fastly.jsdelivr.net/gh/TEGCeylonQi/fangcun-music@main/version.json",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/TEGCeylonQi/fangcun-music/main/version.json",
+    "https://gh-proxy.org/https://raw.githubusercontent.com/TEGCeylonQi/fangcun-music/main/version.json",
+    "https://raw.githubusercontent.com/TEGCeylonQi/fangcun-music/main/version.json"
+  ],
+  "downloadPrefixes": [
+    "",
+    "https://gh-proxy.com/",
+    "https://gh-proxy.org/",
+    "https://ghproxy.net/"
+  ]
+}
