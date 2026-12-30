@@ -1,9 +1,9 @@
 {
-  "versionCode": 128,
-  "versionName": "1.0.8",
-  "apkUrl": "https://github.com/TEGCeylonQi/fangcun-music/releases/download/v1.0.8/fangcun-music-1.0.8.apk",
-  "sha256": "dcb143ece112e12baeda32fad011b108ed5d6860b29c896e52eee3632bb0d39d",
-  "sizeBytes": 16532058,
+  "versionCode": 129,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/TEGCeylonQi/fangcun-music/releases/download/v1.0.0/fangcun-music-1.0.0.apk",
+  "sha256": "03f5f802818125c481a23171eedfb704d78f891e884d536271db367b8a4d042b",
+  "sizeBytes": 16548438,
   "force": false,
-  "notes": "资料库只放自己的歌单，常听搬到首页，副驾能搜索点歌，爱心认得准了。"
+  "notes": "正式首发。方寸之间，听个痛快。"
 }
