@@ -1,9 +1,9 @@
 {
-  "versionCode": 131,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/TEGCeylonQi/fangcun-music/releases/download/v1.0.1/fangcun-music-1.0.1.apk",
-  "sha256": "6d2d09ce6c6e0991c18b9b59ff42a8ed702959d094ebf028212603790610b312",
-  "sizeBytes": 16548442,
+  "versionCode": 132,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/TEGCeylonQi/fangcun-music/releases/download/v1.0.2/fangcun-music-1.0.2.apk",
+  "sha256": "73693f605ca09fc3361224b9356f0df3927e7c3210d91d8de6fe570316d28514",
+  "sizeBytes": 16548438,
   "force": false,
-  "notes": "纯音乐时封面站到中间来，歌名逐字亮起。"
+  "notes": "纯音乐封面居中动画顺好了，切换不再闪。"
 }
