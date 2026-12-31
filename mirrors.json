@@ -4,12 +4,21 @@
     "https://fastly.jsdelivr.net/gh/TEGCeylonQi/fangcun-music@main/version.json",
     "https://gh-proxy.com/https://raw.githubusercontent.com/TEGCeylonQi/fangcun-music/main/version.json",
     "https://gh-proxy.org/https://raw.githubusercontent.com/TEGCeylonQi/fangcun-music/main/version.json",
+    "https://fastgit.cc/https://raw.githubusercontent.com/TEGCeylonQi/fangcun-music/main/version.json",
+    "https://xsadwsd.kdns.fr/https://raw.githubusercontent.com/TEGCeylonQi/fangcun-music/main/version.json",
+    "https://tvv.tw/https://raw.githubusercontent.com/TEGCeylonQi/fangcun-music/main/version.json",
+    "https://ghproxy.imciel.com/https://raw.githubusercontent.com/TEGCeylonQi/fangcun-music/main/version.json",
+    "https://github.ednovas.xyz/https://raw.githubusercontent.com/TEGCeylonQi/fangcun-music/main/version.json",
     "https://raw.githubusercontent.com/TEGCeylonQi/fangcun-music/main/version.json"
   ],
   "downloadPrefixes": [
     "",
     "https://gh-proxy.com/",
     "https://gh-proxy.org/",
-    "https://ghproxy.net/"
+    "https://ghproxy.net/",
+    "https://fastgit.cc/",
+    "https://xsadwsd.kdns.fr/",
+    "https://tvv.tw/",
+    "https://github.ednovas.xyz/"
   ]
 }
