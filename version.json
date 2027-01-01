@@ -1,9 +1,9 @@
 {
-  "versionCode": 133,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/TEGCeylonQi/fangcun-music/releases/download/v1.0.3/fangcun-music-1.0.3.apk",
-  "sha256": "e9c1c8e8ae9d38c63c4fea2001c17671d3fffbd15daabdd6df2041f5ca5b58c4",
-  "sizeBytes": 16548442,
+  "versionCode": 134,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/TEGCeylonQi/fangcun-music/releases/download/v1.0.4/fangcun-music-1.0.4.apk",
+  "sha256": "c8bf5485215f892e8b0ecb0cae0a12f4fed7b18137c86011705d4bf28e25c78e",
+  "sizeBytes": 16548438,
   "force": false,
-  "notes": "标点回来啦，背景闪动多了中档，纯音乐切歌封面慢慢换。"
+  "notes": "浅色模式来了，白天听歌也清爽，封面上的字更清楚了。"
 }
